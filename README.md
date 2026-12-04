@@ -49,18 +49,36 @@ The dashboard is connected to the PostgreSQL `customer` table and includes:
 ## Visual Insights
 
 <table>
-  <tr>
-    <td><img src="images/revenue_by_category.png" alt="Revenue by category"></td>
-    <td><img src="images/revenue_by_gender.png" alt="Revenue by gender"></td>
-  </tr>
-  <tr>
-    <td><img src="images/revenue_by_age_group.png" alt="Revenue by age group"></td>
-    <td><img src="images/avg_spend_subscription.png" alt="Average spend by subscription status"></td>
-  </tr>
-  <tr>
-    <td><img src="images/top_discounted_products.png" alt="Top discounted products"></td>
-    <td><img src="images/loyalty_segments.png" alt="Customers by loyalty segment"></td>
-  </tr>
+<tr>
+<th>Visual Insights</th>
+<th>Screenshot</th>
+</tr>
+
+<tr>
+<td>Revenue by Category</td>
+<td><a href="revenue_by_category.png">View</a></td>
+</tr>
+
+<tr>
+<td>Sales by Category</td>
+<td><a href="sales_by_category.png">View</a></td>
+</tr>
+
+<tr>
+<td>Revenue by Age Group</td>
+<td><a href="revenue_by_age_group.png">View</a></td>
+</tr>
+
+<tr>
+<td>Sales by Age Group</td>
+<td><a href="sales_by_age_group.png">View</a></td>
+</tr>
+
+<tr>
+<td>% of Customers by Subscribers Status</td>
+<td><a href="customer_by_subscribers_status.png">View</a></td>
+</tr>
+
 </table>
 
 ## Recommendations
